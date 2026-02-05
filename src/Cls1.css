@@ -1,0 +1,50 @@
+.counter-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.counter-title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.btn-group {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Button variants */
+.increment {
+  background-color: hsl(134, 61%, 41%);
+}
+.increment:hover{
+    background-color: hsl(134, 61%, 31%);
+}
+.decrement {
+  background-color: hsl(354, 81%, 62%);
+}
+.decrement:hover{
+    background-color: hsl(354, 81%, 52%);
+}
+.reset {
+  background-color: hsl(208, 7%, 46%);
+}
+.reset:hover{
+  background-color: hsl(208, 7%, 36%);
+}
